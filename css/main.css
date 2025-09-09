@@ -1,0 +1,135 @@
+body {
+  background-color: #fdf6ec;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  color: #222;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 0.3rem;
+  position: relative;
+}
+h1::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 8px;
+  background: #f9c66a;
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+/* ====== الفواصل المنقطة ====== */
+.dotted {
+  border: none;
+  border-top: 3px dotted #666;
+  margin: 1.5rem auto;
+  width: 80%;
+}
+
+/* ====== bookmark section ====== */
+
+.bookmark-body h2 {
+  color: #6ab04c;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+.bookmark-body h2 i {
+  color: #b5b16e;
+  font-size: 1.3em;
+}
+
+.site-name label i,
+.site-url label i {
+  color: #333;
+  font-size: 1.2em;
+}
+
+/* ====== Submit button ====== */
+.btn-submit {
+  background-color: #d35400;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 7px;
+  margin: 1rem 0;
+  width: 180px;
+}
+.btn-submit:hover {
+  background-color: #a0522d;
+}
+
+/* ====== Table styling ====== */
+.table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.table th {
+  background: none;
+  color: #222;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.table td {
+  vertical-align: middle;
+  font-size: 1.05rem;
+  border-top: 1px dotted #ccc;
+}
+.table tbody tr:hover {
+  background-color: #fdf0d5;
+}
+
+/* ====== Visit button (أصغر) ====== */
+.btn-visit {
+  background-color: #6ab04c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-visit:hover {
+  background-color: #4b8b2e;
+}
+
+/* ====== Delete button (أصغر) ====== */
+.btn-delete {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-delete:hover {
+  background-color: #c0392b;
+}
+
+/* ====== Input fields ====== */
+input.form-control {
+  border-radius: 7px;
+  font-size: 1.1rem;
+}
+
+/* ====== Google font ====== */
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+
+/* إعادة ضبط زر submit النهائي */
+.btn-submit {
+  background-color: #a0522d;
+  color: #fff;
+}
+.btn-submit:hover {
+  background-color: #8b4513;
+}
